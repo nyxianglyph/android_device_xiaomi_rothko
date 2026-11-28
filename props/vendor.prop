@@ -232,7 +232,9 @@ ro.hardware.fp.mievent=true
 ro.hardware.fp.halworkmode=true
 ro.bluetooth.a2dp_offload.supported=true
 persist.bluetooth.a2dp_offload.cap=sbc-aac-ldac-lhdcv3-lhdcv5
-persist.bluetooth.a2dp_offload.disabled=false
+# A2DP goes through the software encoder: the offload path starts but stays
+# silent with the source-built Bluetooth stack.
+persist.bluetooth.a2dp_offload.disabled=true
 persist.vendor.bluetooth.supportopphdt=yes
 audio.offload.video=true
 audio.offload.min.duration.secs=30
