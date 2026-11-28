@@ -66,6 +66,8 @@ to the ROM source, which are in `patches/`:
   the display at it for as long as the sensor area is on screen;
 - one gives SystemUI the doze options a panel with a low power mode of its
   own needs;
+- one makes SystemUI follow the always-on display that is only on while
+  charging;
 - one names a network from the carrier list when the modem reports only its
   number;
 - one lets Aperture take the main cameras from an overlay and record 60 fps
